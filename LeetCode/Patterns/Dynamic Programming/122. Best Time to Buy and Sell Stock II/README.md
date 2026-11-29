@@ -21,7 +21,7 @@ On each day, you may decide to buy and/or sell the stock. You can only hold  **a
 
 Find and return  *the  **maximum**  profit you can achieve* .
 
-**Example 1:**
+OriginalPython **Example 1:**
 
 ```
 Input: prices = [7,1,5,3,6,4]
