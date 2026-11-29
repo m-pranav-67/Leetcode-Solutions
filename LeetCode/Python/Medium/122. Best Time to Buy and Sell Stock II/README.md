@@ -8,8 +8,8 @@
 Array, Dynamic Programming, Greedy
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 2 ms
+- **Memory:** 13.6 MB
 
 ---
 
@@ -21,7 +21,7 @@ On each day, you may decide to buy and/or sell the stock. You can only hold  **a
 
 Find and return  *the  **maximum**  profit you can achieve* .
 
-OriginalPython **Example 1:**
+**Example 1:**
 
 ```
 Input: prices = [7,1,5,3,6,4]
