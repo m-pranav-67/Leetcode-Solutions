@@ -35,7 +35,7 @@ Given an array of integers  `nums` ,  *find the next permutation of*   `nums` .
 
 The replacement must be  **[in place](http://en.wikipedia.org/wiki/In-place_algorithm)**  and use only constant extra memory.
 
-**Example 1:**
+OriginalPython **Example 1:**
 
 ```
 Input: nums = [1,2,3]
