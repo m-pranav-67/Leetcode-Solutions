@@ -8,8 +8,8 @@
 Array, Greedy
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 67 ms
+- **Memory:** 17.7 MB
 
 ---
 
@@ -28,7 +28,7 @@ You are giving candies to these children subjected to the following requirements
 
 Return the  **minimum**  number of candies you need to have to distribute the candies to the children.
 
-OriginalPython **Example 1:**
+**Example 1:**
 
 ```
 Input: ratings = [1,0,2]
