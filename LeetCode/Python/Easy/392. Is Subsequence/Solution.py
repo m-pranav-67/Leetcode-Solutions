@@ -1,9 +1,11 @@
 class Solution(object):
     def isSubsequence(self, s, t):
-        i=0
-        j=0
-        while i<len(s) and j<len(t):
-            if s[i]==t[j]:
-                i+=1
-            j+=1
-        return i==len(s)
+        from itertools import combinations
+        n = len(t)
+        for ind in combinations(range(n),len(s)):
+            sub=""
+            for i in ind:
+                sub +=t[i]
+            if sub == s:
+                return True
+        return False
