@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 14 / 238 (5.9%)
+- **Completed:** 15 / 238 (6.3%)
 
 ---
 
@@ -139,7 +139,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 ### 📂 MODULE  3.10: DPSTYLE PROBLEMS GIVES TLE
 - [ ] House Robber
 - [ ] Jump Game
-- [ ] Stone Game
+- [x] [Stone Game](./Python/Medium/Stone Game/)
 - [ ] Matchsticks to Square
 - [ ] Bulb Switcher
 
