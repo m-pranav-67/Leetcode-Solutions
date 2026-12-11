@@ -139,7 +139,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 ### 📂 MODULE  3.10: DPSTYLE PROBLEMS GIVES TLE
 - [ ] House Robber
 - [ ] Jump Game
-- [x] [Stone Game](./Python/Medium/Stone Game/)
+- [x] [Stone Game](./Python/Medium/909. Stone Game/)
 - [ ] Matchsticks to Square
 - [ ] Bulb Switcher
 
