@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 11 / 100 (11.0%)
+- **Completed:** 12 / 100 (12.0%)
 
 ---
 
@@ -33,7 +33,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 ### 📂 Hash Map & String
 - [ ] Group Anagrams
 - [x] [Longest Consecutive Sequence](./Python/Medium/128. Longest Consecutive Sequence/)
-- [ ] Valid Parentheses
+- [x] [Valid Parentheses](./Python/Easy/Valid Parentheses/)
 - [ ] Decode String
 - [x] [Valid Palindrome](./C/Easy/125. Valid Palindrome/)
 - [ ] Longest Palindromic Substring
