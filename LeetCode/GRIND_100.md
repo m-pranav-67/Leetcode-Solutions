@@ -33,7 +33,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 ### 📂 Hash Map & String
 - [ ] Group Anagrams
 - [x] [Longest Consecutive Sequence](./Python/Medium/128. Longest Consecutive Sequence/)
-- [x] [Valid Parentheses](./Python/Easy/Valid Parentheses/)
+- [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
 - [ ] Decode String
 - [x] [Valid Palindrome](./C/Easy/125. Valid Palindrome/)
 - [ ] Longest Palindromic Substring
